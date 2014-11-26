@@ -1,4 +1,3 @@
-#Basic build
 EasyCukes relies on [Maven](https://maven.apache.org/).
 
 First thing to do then is to install and configure Maven. Please have a look at [their website](https://maven.apache.org) for more information about that part.
