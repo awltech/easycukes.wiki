@@ -33,3 +33,8 @@ Just specify your application package in the `glue` parameter as described in th
 For information, remember that Cucumber can generate for you the skeletons of methods you should use by simply executing your tests after writing the steps you need. Those won't be found in the glue (which is normal) and Cucumber will propose you the ones you need to implement.
 
 #Overriding or using methods from the framework
+As far as you have the EasyCukes dependency in your pom.xml, keep in mind you can also use, or override methods from the framework. For example, you can easily use the `DataInjector`, or the `ExecutionContext` in order to save/retrieve data to be manipulated for the tests.
+
+You can also easily reuse all the helpers which have been developed for parsing JSon, or using SCMs.
+
+Just have a look at our source code for examples, or ask a question in the issues if you have any specific request.
