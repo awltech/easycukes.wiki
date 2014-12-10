@@ -87,4 +87,5 @@ In order for your tests to be executed by Maven through JUnit, we'll just need t
 
 	}
 
-we use the CukeSpace framwork to integrate cucumber and Arquillian 
+the annotation @RunWith means that we delegate the lanch of application to the CukeSpace framwork (it's a framework allowing integratation between cucumber and Arquillian) 
+the annotation @Deployement creates and deploy the JSF application test in an embedded container server 
