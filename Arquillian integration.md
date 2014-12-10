@@ -66,7 +66,7 @@ we just need to add the dependencies :
 
 # JUnit Runner
 
-In order for your tests to be executed by Maven through JUnit, we'll just need to implement a small Runner in your project, in which you'll be able to specify some Arquillian and Cucumber options:
+To test Arquillian in easycukes, you we'll just need to implement a small Runner in your project, in which you'll be able to specify some Arquillian and Cucumber options:
 
 	@RunWith(CukeSpace.class)
 	@Glues({ stepDefClasses.class})
