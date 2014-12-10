@@ -78,13 +78,16 @@ import org.junit.runner.RunWith;
 import cucumber.api.CucumberOptions;
 import cucumber.runtime.arquillian.CukeSpace;
 import cucumber.runtime.arquillian.api.Glues;
+
 @RunWith(CukeSpace.class)
 @Glues({ stepDefClasses.class})
+
 @CucumberOptions(features = { "classpath:features/" }, format = { "json",
 		"html:target/cucumber-report/html", "json:target/cucumber-report.json" }, tags = { "~@wip" })
 public class RunCukesTest {
 	@Deployment(testable = false)
 	public static Archive<?> createDeployment() {
+
 		return create(WebArchive.class, "myWar.war")
 				.addAsWebInfResource(EmptyAsset.INSTANCE, "beans.xml")
 				.addAsWebInfResource(
@@ -95,5 +98,6 @@ public class RunCukesTest {
 				.addClass(MyController.class);
 	}
 }
+
 
 we use the CukeSpace framwork to integrate cucumber and Arquillian 
