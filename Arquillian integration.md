@@ -68,9 +68,13 @@ we just need to add the dependencies :
 
 In order for your tests to be executed by Maven through JUnit, we'll just need to implement a small Runner in your project, in which you'll be able to specify some Arquillian and Cucumber options:
 
-@RunWith(CukeSpace.class)@Glues({ stepDefClasses.class})@CucumberOptions(features = { "classpath:features/" }, format = { "json",
+@RunWith(CukeSpace.class)
+@Glues({ stepDefClasses.class})
+@CucumberOptions(features = { "classpath:features/" }, format = { "json",
 		"html:target/cucumber-report/html", "json:target/cucumber-report.json" }, tags = { "~@wip" })
-public class RunCukesTest {@Deployment(testable = false)public static Archive<?> createDeployment() {
+public class RunCukesTest {
+	@Deployment(testable = false)
+	public static Archive<?> createDeployment() {
 		return create(WebArchive.class, "myWar.war")
 				.addAsWebInfResource(EmptyAsset.INSTANCE, "beans.xml")
 				.addAsWebInfResource(
@@ -82,5 +86,4 @@ public class RunCukesTest {@Deployment(testable = false)public static Archive<?>
 	}
 
 }
-
 we use the CukeSpace framwork to integrate cucumber and Arquillian 
