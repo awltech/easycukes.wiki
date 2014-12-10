@@ -3,4 +3,4 @@ In this page we will describe an example (https://github.com/awltech/easycukes/t
 . The first use Arquillian used to deploy a JSF application test locally
 . The second launch easycukes selenium to make GUI test this application locally deployed
 
-# [POM configuration](POM configuration)
+# POM configuration
