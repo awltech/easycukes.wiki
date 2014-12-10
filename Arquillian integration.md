@@ -69,7 +69,6 @@ we just need to add the dependencies :
 In order for your tests to be executed by Maven through JUnit, we'll just need to implement a small Runner in your project, in which you'll be able to specify some Arquillian and Cucumber options:
 
 import static org.jboss.shrinkwrap.api.ShrinkWrap.create;
-
 import org.jboss.arquillian.container.test.api.Deployment;
 import org.jboss.shrinkwrap.api.Archive;
 import org.jboss.shrinkwrap.api.asset.EmptyAsset;
@@ -80,13 +79,11 @@ import org.junit.runner.RunWith;
 import cucumber.api.CucumberOptions;
 import cucumber.runtime.arquillian.CukeSpace;
 import cucumber.runtime.arquillian.api.Glues;
-
 @RunWith(CukeSpace.class)
 @Glues({ stepDefClasses.class})
 @CucumberOptions(features = { "classpath:features/" }, format = { "json",
 		"html:target/cucumber-report/html", "json:target/cucumber-report.json" }, tags = { "~@wip" })
 public class RunCukesTest {
-
 	@Deployment(testable = false)
 	public static Archive<?> createDeployment() {
 		return create(WebArchive.class, "myWar.war")
