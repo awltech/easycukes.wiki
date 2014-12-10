@@ -4,14 +4,14 @@ In this page we will describe an example (https://github.com/awltech/easycukes/t
 . The second launch easycukes selenium to make GUI test this application locally deployed
 
 # POM configuration
-we just need to add the Arquallian and embedded containers dependencies :
+we just need to add the dependencies :
 			
 1. Arquillian
-**	<dependency>**
-		**<groupId>org.jboss.arquillian</groupId>**
-		**<artifactId>arquillian-bom</artifactId>				**
-		**<version>1.1.5.Final</version>**
-	**</dependency>**
+	<dependency>
+		<groupId>org.jboss.arquillian</groupId>
+		<artifactId>arquillian-bom</artifactId>
+		<version>1.1.5.Final</version>
+	</dependency>
 
 2. Jboss AS container
 	<dependency>
