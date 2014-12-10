@@ -11,6 +11,11 @@ we just need to add the dependencies :
 		<artifactId>arquillian-bom</artifactId>				
 		<version>1.1.5.Final</version>
 	</dependency>
+	<dependency>
+		<groupId>org.jboss.arquillian.junit</groupId>
+		<artifactId>arquillian-junit-container</artifactId>
+		<scope>test</scope>
+	</dependency> 
 
 ### 2. Jboss AS container
 	<dependency>
@@ -43,7 +48,20 @@ we just need to add the dependencies :
 		<artifactId>javaee-api</artifactId>
 		<version>6.0-5</version>
 		<scope>provided</scope>
-	</dependency>                  
+	</dependency> 
+               
+### 3. Easycukes
+	<dependency>
+		<groupId>com.worldline.easycukes</groupId>
+		<artifactId>easycukes-selenium</artifactId>
+		<version>1.0.0-SNAPSHOT</version>
+	</dependency>
 
+### 4. cukespace
+	<dependency>
+		<groupId>com.github.cukespace</groupId>
+		<artifactId>cukespace-core</artifactId>
+		<version>1.5.11-SNAPSHOT</version>
+	</dependency>
 	
 
