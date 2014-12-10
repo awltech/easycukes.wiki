@@ -73,7 +73,6 @@ In order for your tests to be executed by Maven through JUnit, we'll just need t
 @CucumberOptions(features = { "classpath:features/" }, format = { "json",
 		"html:target/cucumber-report/html", "json:target/cucumber-report.json" }, tags = { "~@wip" })
 public class RunCukesTest {
-
 	@Deployment(testable = false)
 	public static Archive<?> createDeployment() {
 		return create(WebArchive.class, "myWar.war")
