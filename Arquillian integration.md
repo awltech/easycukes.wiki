@@ -5,7 +5,12 @@ In this page we will describe an example (https://github.com/awltech/easycukes/t
 
 # POM configuration
 we just need to add the dependencies :			
-### 1. Arquillian<dependency><groupId>org.jboss.arquillian</groupId><artifactId>arquillian-bom</artifactId>		<version>1.1.5.Final</version></dependency>
+### 1. Arquillian
+	<dependency>
+		<groupId>org.jboss.arquillian</groupId>
+		<artifactId>arquillian-bom</artifactId>				
+		<version>1.1.5.Final</version>
+	</dependency>
 
 ### 2. Jboss AS container
 	<dependency>
@@ -26,7 +31,7 @@ we just need to add the dependencies :
 		<artifactId>arquillian-protocol-servlet</artifactId>
 		<scope>test</scope>
 	</dependency>
-3. Glassfish container 
+### 3. Glassfish container 
 	<dependency>
 		<groupId>org.jboss.arquillian.container</groupId>
 		<artifactId>arquillian-glassfish-managed-3.1</artifactId>
