@@ -71,7 +71,6 @@ In order for your tests to be executed by Maven through JUnit, we'll just need t
 import static org.jboss.shrinkwrap.api.ShrinkWrap.create;import org.jboss.arquillian.container.test.api.Deployment;import org.jboss.shrinkwrap.api.Archive;import org.jboss.shrinkwrap.api.asset.EmptyAsset;import org.jboss.shrinkwrap.api.asset.StringAsset;import org.jboss.shrinkwrap.api.spec.WebArchive;import org.junit.runner.RunWith;import cucumber.api.CucumberOptions;
 import cucumber.runtime.arquillian.CukeSpace;import cucumber.runtime.arquillian.api.Glues;
 @RunWith(CukeSpace.class)@Glues({ stepDefClasses.class})@CucumberOptions(features = { "classpath:features/" }, format = { "json","html:target/cucumber-report/html", "json:target/cucumber-report.json" }, tags = { "~@wip" })
-public class RunCukesTest {@Deployment(testable = false)public static Archive<?> createDeployment() {
-		return create(WebArchive.class, "myWar.war").addAsWebInfResource(EmptyAsset.INSTANCE, "beans.xml").addAsWebInfResource(new StringAsset("<faces-config version=\"2.0\"/>"),				"faces-config.xml").addAsWebResource(new File("src/main/webapp/myPage.xhtml"),		"myPage.xhtml").addClass(MyClass.class).addClass(MyController.class);}}
+public class RunCukesTest {@Deployment(testable = false)public static Archive<?> createDeployment() {		return create(WebArchive.class, "myWar.war").addAsWebInfResource(EmptyAsset.INSTANCE, "beans.xml").addAsWebInfResource(new StringAsset("<faces-config version=\"2.0\"/>"),				"faces-config.xml").addAsWebResource(new File("src/main/webapp/myPage.xhtml"),		"myPage.xhtml").addClass(MyClass.class).addClass(MyController.class);}}
 
 we use the CukeSpace framwork to integrate cucumber and Arquillian 
