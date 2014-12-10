@@ -4,8 +4,9 @@ In this page we will describe an example (https://github.com/awltech/easycukes/t
 . The second launch easycukes selenium to make GUI test this application locally deployed
 
 # POM configuration
-we just need to add the dependencies :			
-### 1. Arquillian
+we just need to add the dependencies :	
+		
+### * . _Arquillian_
 	<dependency>
 		<groupId>org.jboss.arquillian</groupId>
 		<artifactId>arquillian-bom</artifactId>				
@@ -15,9 +16,8 @@ we just need to add the dependencies :
 		<groupId>org.jboss.arquillian.junit</groupId>
 		<artifactId>arquillian-junit-container</artifactId>
 		<scope>test</scope>
-	</dependency> 
-
-### 2. Jboss AS container
+	</dependency>
+###  * . _Jboss AS container_
 	<dependency>
 		<groupId>org.jboss.as</groupId>
 		<artifactId>jboss-as-arquillian-container-managed</artifactId>
@@ -36,7 +36,7 @@ we just need to add the dependencies :
 		<artifactId>arquillian-protocol-servlet</artifactId>
 		<scope>test</scope>
 	</dependency>
-### 3. Glassfish container 
+### * . _Glassfish container_
 	<dependency>
 		<groupId>org.jboss.arquillian.container</groupId>
 		<artifactId>arquillian-glassfish-managed-3.1</artifactId>
@@ -50,14 +50,14 @@ we just need to add the dependencies :
 		<scope>provided</scope>
 	</dependency> 
                
-### 3. Easycukes
+### * . _Easycukes_
 	<dependency>
 		<groupId>com.worldline.easycukes</groupId>
 		<artifactId>easycukes-selenium</artifactId>
 		<version>1.0.0-SNAPSHOT</version>
 	</dependency>
 
-### 4. cukespace
+### * . _Cukespace_
 	<dependency>
 		<groupId>com.github.cukespace</groupId>
 		<artifactId>cukespace-core</artifactId>
