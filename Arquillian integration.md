@@ -8,7 +8,7 @@ we need only to :
 # POM configuration
 we just need to add the dependencies :	
 		
-### * _Arquillian_
+### _Arquillian_
 	<dependency>
 		<groupId>org.jboss.arquillian</groupId>
 		<artifactId>arquillian-bom</artifactId>				
@@ -19,7 +19,7 @@ we just need to add the dependencies :
 		<artifactId>arquillian-junit-container</artifactId>
 		<scope>test</scope>
 	</dependency>
-###  _Jboss AS container_
+### _Jboss AS container_
 	<dependency>
 		<groupId>org.jboss.as</groupId>
 		<artifactId>jboss-as-arquillian-container-managed</artifactId>
@@ -38,7 +38,7 @@ we just need to add the dependencies :
 		<artifactId>arquillian-protocol-servlet</artifactId>
 		<scope>test</scope>
 	</dependency>
-### * _Glassfish container_
+### _Glassfish container_
 	<dependency>
 		<groupId>org.jboss.arquillian.container</groupId>
 		<artifactId>arquillian-glassfish-managed-3.1</artifactId>
@@ -52,14 +52,14 @@ we just need to add the dependencies :
 		<scope>provided</scope>
 	</dependency> 
                
-### * _Easycukes_
+### _Easycukes_
 	<dependency>
 		<groupId>com.worldline.easycukes</groupId>
 		<artifactId>easycukes-selenium</artifactId>
 		<version>1.0.0-SNAPSHOT</version>
 	</dependency>
 
-### * _Cukespace_
+### _Cukespace_
 	<dependency>
 		<groupId>com.github.cukespace</groupId>
 		<artifactId>cukespace-core</artifactId>
