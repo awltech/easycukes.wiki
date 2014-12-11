@@ -19,7 +19,7 @@ we just need to add the dependencies :
 		<artifactId>arquillian-junit-container</artifactId>
 		<scope>test</scope>
 	</dependency>
-###  * _Jboss AS container_
+###  _Jboss AS container_
 	<dependency>
 		<groupId>org.jboss.as</groupId>
 		<artifactId>jboss-as-arquillian-container-managed</artifactId>
