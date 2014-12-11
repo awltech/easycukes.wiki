@@ -1,15 +1,15 @@
 Easycukes allows you to work with [Arquillian](http://arquillian.org/) easily (refer to https://github.com/awltech/easycukes/tree/master/easycukes-examples/easycukes-arquillian-example to see an example)   
 You need only to :    
 * install easycukes framework 
-* install [cukesspace framwork](https://github.com/cukespace/cukespace) : framework allowing integratation between [Cucumber](https://github.com/cucumber/cucumber-jvm)and Arquillian
+* install [cukespace framwork](https://github.com/cukespace/cukespace) : framework allowing integratation between [Cucumber](https://github.com/cucumber/cucumber-jvm)and Arquillian
 * configure POM file by adding dependencies 
 * implement JUnit Runner to launch application    
 
 # Install easycukes framework
-please Refer to page [Building-EasyCukes ](https://github.com/awltech/easycukes/wiki/Building-EasyCukes) to build and install easyCukes framework
+Please refer to page [Building-EasyCukes ](https://github.com/awltech/easycukes/wiki/Building-EasyCukes) to build and install easyCukes framework
 
-# Install cukesspace framework
-to install cukesspace framework, just follow the installation guide https://github.com/cukespace
+# Install cukespace framework
+To install cukespace framework, just follow the installation guide https://github.com/cukespace
 
 # POM configuration
 You just need to add the dependencies :	
