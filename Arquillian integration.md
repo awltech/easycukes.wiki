@@ -86,8 +86,3 @@ To test Arquillian in easycukes, you we'll just need to implement a small Runner
 
 the annotation @RunWith means that CukeSpace framwork (https://github.com/cukespace/cukespace is a framework allowing integratation between cucumber and Arquillian) will launch the application   
 the annotation @Deployement creates and deploy the JSF application test in an embedded container server 
-
-# Installation
-To install easycukes in to your local repository you need to use the following command:
-
-mvn install
