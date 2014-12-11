@@ -6,7 +6,7 @@ we need only to :
 * implement JUnit Runner to launch application    
 
 # Install easycukes framework
-
+refer to page [Building-EasyCukes ](https://github.com/awltech/easycukes/wiki/Building-EasyCukes) to build and install easyCukes framework
 # Install cukesspace framework
 
 # POM configuration
