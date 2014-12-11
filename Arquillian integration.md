@@ -88,3 +88,6 @@ the annotation @RunWith means that CukeSpace framwork (https://github.com/cukesp
 the annotation @Deployement creates and deploy the JSF application test in an embedded container server 
 
 # Installation
+To install easycukes in to your local repository you need to use the following command:
+
+mvn install
