@@ -5,6 +5,10 @@ we need only to :
 * configure POM file by adding dependencies 
 * implement JUnit Runner to launch application    
 
+# Install easycukes
+
+# Install cukesspace
+
 # POM configuration
 we just need to add the dependencies :	
 		
