@@ -10,7 +10,7 @@ refer to page [Building-EasyCukes ](https://github.com/awltech/easycukes/wiki/Bu
 install easyCukes framework
 
 # Install cukesspace framework
-use installation guide https://github.com/cukespace/cukespace#installation to install cukespace framework
+to install cukesspace framework, just follow the installation guide https://github.com/cukespace
 
 # POM configuration
 we just need to add the dependencies :	
