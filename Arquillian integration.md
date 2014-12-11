@@ -1,4 +1,4 @@
-easycukes allows us to work with Arquillian easily (refer to https://github.com/awltech/easycukes/tree/master/easycukes-examples/easycukes-arquillian-example) : we need only to configure our POM file and to implement our JUnit Runner    
+easycukes allows us to work with [Arquillian](http://arquillian.org/) easily (refer to https://github.com/awltech/easycukes/tree/master/easycukes-examples/easycukes-arquillian-example) : we need only to configure our POM file and to implement our JUnit Runner    
 
 # POM configuration
 we just need to add the dependencies :	
