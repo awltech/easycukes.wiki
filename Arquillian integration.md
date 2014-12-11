@@ -6,8 +6,11 @@ we need only to :
 * implement JUnit Runner to launch application    
 
 # Install easycukes framework
-refer to page [Building-EasyCukes ](https://github.com/awltech/easycukes/wiki/Building-EasyCukes) to build and install easyCukes framework
+refer to page [Building-EasyCukes ](https://github.com/awltech/easycukes/wiki/Building-EasyCukes) to build and 
+install easyCukes framework
+
 # Install cukesspace framework
+use installation guide https://github.com/cukespace/cukespace#installation to install cukespace framework
 
 # POM configuration
 we just need to add the dependencies :	
