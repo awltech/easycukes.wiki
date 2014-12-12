@@ -1,4 +1,4 @@
-Easycukes allows you to work with [Arquillian](http://arquillian.org/) easily (refer to https://github.com/awltech/easycukes/tree/master/easycukes-examples/easycukes-arquillian-example to see an example)   
+Easycukes allows you to work with [Arquillian](http://arquillian.org/) easily (refer to https://github.com/awltech/easycukes/tree/master/easycukes-examples/easycukes-example-arquillian to see an example)   
 You need only to :    
 * install easycukes framework 
 * install [cukespace framework](https://github.com/cukespace/cukespace) : framework allowing integratation between [Cucumber](https://github.com/cucumber/cucumber-jvm)and Arquillian
@@ -77,9 +77,8 @@ You just need to add the dependencies :
 To test Arquillian in easycukes, you we'll just need to implement a small Runner in your project, in which you'll be able to specify some Arquillian and Cucumber options:
 
 	@RunWith(CukeSpace.class)
-	@Glues({ stepDefClasses.class})
 	@CucumberOptions(features = { "classpath:features/" }, format = { "json",
-			"html:target/cucumber-report/html", "json:target/cucumber-report.json" }, tags = { "~@wip" })
+		"html:target/cucumber-report/html", "json:target/cucumber-report.json" }, tags = { "~@wip" }, 	glue = { "com.worldline.easycukes" })
 	public class RunCukesTest {
 		@Deployment(testable = false)
 		public static Archive<?> createDeployment() {
