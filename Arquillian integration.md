@@ -1,9 +1,10 @@
-Easycukes allows you to work with [Arquillian](http://arquillian.org/) easily (refer to https://github.com/awltech/easycukes/tree/master/easycukes-examples/easycukes-example-arquillian to see an example)   
-You need only to :    
-* install easycukes framework 
-* install [cukespace framework](https://github.com/cukespace/cukespace) : framework allowing integratation between [Cucumber](https://github.com/cucumber/cucumber-jvm)and Arquillian
-* configure POM file by adding dependencies 
-* implement JUnit Runner to launch application    
+Easycukes allows you to work with [Arquillian](http://arquillian.org/) easily (refer to https://github.com/awltech/easycukes/tree/master/easycukes-examples/easycukes-example-arquillian to see an example).
+   
+You only need to:    
+* install easycukes framework, 
+* install [cukespace framework](https://github.com/cukespace/cukespace) : framework allowing integratation between [Cucumber](https://github.com/cucumber/cucumber-jvm)and Arquillian,
+* configure POM file by adding dependencies, 
+* implement JUnit Runner to launch application,
 
 # Install easycukes framework
 Please refer to page [Building-EasyCukes ](https://github.com/awltech/easycukes/wiki/Building-EasyCukes) to build and install easyCukes framework
@@ -14,7 +15,9 @@ To install cukespace framework, just follow the installation guide https://githu
 # POM configuration
 You just need to add the dependencies :	
 		
-### _Arquillian_
+##Arquillian
+
+```xml
 	<dependency>
 		<groupId>org.jboss.arquillian</groupId>
 		<artifactId>arquillian-bom</artifactId>				
@@ -25,7 +28,11 @@ You just need to add the dependencies :
 		<artifactId>arquillian-junit-container</artifactId>
 		<scope>test</scope>
 	</dependency>
-### _Jboss AS container_
+```
+
+##Jboss AS container
+
+```xml
 	<dependency>
 		<groupId>org.jboss.as</groupId>
 		<artifactId>jboss-as-arquillian-container-managed</artifactId>
@@ -44,7 +51,11 @@ You just need to add the dependencies :
 		<artifactId>arquillian-protocol-servlet</artifactId>
 		<scope>test</scope>
 	</dependency>
-### _Glassfish container_
+```
+
+##Glassfish container
+
+```xml
 	<dependency>
 		<groupId>org.jboss.arquillian.container</groupId>
 		<artifactId>arquillian-glassfish-managed-3.1</artifactId>
@@ -57,25 +68,33 @@ You just need to add the dependencies :
 		<version>6.0-5</version>
 		<scope>provided</scope>
 	</dependency> 
-               
-### _Easycukes_
+```      
+         
+##Easycukes
+
+```xml
 	<dependency>
 		<groupId>com.worldline.easycukes</groupId>
 		<artifactId>easycukes-selenium</artifactId>
 		<version>1.0.0-SNAPSHOT</version>
 	</dependency>
+```
 
-### _Cukespace_
+##Cukespace
+
+```xml
 	<dependency>
 		<groupId>com.github.cukespace</groupId>
 		<artifactId>cukespace-core</artifactId>
 		<version>1.5.11-SNAPSHOT</version>
 	</dependency>
+```
 
-# JUnit Runner
+#JUnit Runner
 
 To test Arquillian in easycukes, you we'll just need to implement a small Runner in your project, in which you'll be able to specify some Arquillian and Cucumber options:
 
+```java
 	@RunWith(CukeSpace.class)
 	@CucumberOptions(features = { "classpath:features/" }, format = { "json",
 		"html:target/cucumber-report/html", "json:target/cucumber-report.json" }, tags = { "~@wip" }, 	glue = { "com.worldline.easycukes" })
@@ -93,6 +112,7 @@ To test Arquillian in easycukes, you we'll just need to implement a small Runner
 		}
 
 	}
+```
 
-The annotation @RunWith means that CukeSpace framwork (https://github.com/cukespace/cukespace is a) will launch the application   
-The annotation @Deployement creates and deploy the JSF application test in an embedded container server 
+The annotation `@RunWith` means that CukeSpace framwork (https://github.com/cukespace/cukespace) will launch the application   
+The annotation `@Deployement` creates and deploy the JSF application test in an embedded container server.
