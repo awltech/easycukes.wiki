@@ -1,6 +1,7 @@
 [DbUnit](http://dbunit.sourceforge.net/) is an open source framwork to manage a database state throughout a test application.  
-In order to cover several kind of test, EasyCukes, allows to use easily and effectively the Dbunit framework.
-
+In order to cover several kind of tests,EasyCukes and mostly by easycukes-dbunit component (), allows to use easily and effectively the Dbunit framework
+ 
+With EasyCukes the integrity of database is ensure by 
 With EasyCukes you can easily inject data in your database 2 different ways :   
 * Using Cucumber : calling the avalaible step "_**fill the table \"(.*?)\ with data**_" 
 * Using XML datasets : it's an DbUnit's representation of the table  
