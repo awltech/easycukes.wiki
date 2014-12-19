@@ -1,1 +1,2 @@
-[DbUnit](http://dbunit.sourceforge.net/) is a open source framwork to
+[DbUnit](http://dbunit.sourceforge.net/) is an open source framwork to manage a database state throughout a test.  
+In order to cover several kind of test, EasyCukes, allows to work easily with Dbunit framework
