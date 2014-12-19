@@ -8,8 +8,12 @@ In the same way to work with Arquillian, you just nedd to :
 
 # Installation       
 ## POM Configuration
-use the easyCukes dependance in pom.xml
-
+use the easyCukes dependance in pom.xml  
+    <dependency>
+        <groupId>com.worldline.easycukes</groupId>
+        <artifactId>easycukes-dbunit</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </dependency>
 
 
 # Available Steps   
