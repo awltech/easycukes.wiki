@@ -3,11 +3,11 @@ In order to cover several kind of tests,EasyCukes and mostly by easycukes-dbunit
 
 # Available Steps  
 EasyCukes is comming with a list of steps  
-## Database state 
+## Database state  
 EasyCukes provides an easy way to ensure the integrity of database state by using the available steps 
 * the operation before executing tests is (NONE|UPDATE|INSERT|...)
 * the operation after executing tests is (NONE|UPDATE|INSERT|...)  
-## Data Injection
+## Data Injection  
 With EasyCukes you can easily inject data in your database 2 different ways :   
 * Using Cucumber : calling the avalaible step "_**fill the table \"(.*?)\ with data**_" 
 * Using XML datasets : it's an DbUnit's representation of the table  
