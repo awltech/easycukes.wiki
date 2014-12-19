@@ -1,5 +1,12 @@
 [DbUnit](http://dbunit.sourceforge.net/) is an open source framwork to manage a database state throughout a test application.  
-In order to cover several kind of tests,EasyCukes and mostly by easycukes-dbunit component ([easycukes-dbunit](https://github.com/awltech/easycukes/tree/master/easycukes-dbunit)), allows to use effectively the Dbunit framework.  
+In order to cover several kind of tests,EasyCukes and mostly by easycukes-dbunit component ([easycukes-dbunit](https://github.com/awltech/easycukes/tree/master/easycukes-dbunit)), allows to use effectively the Dbunit 
+framework.  
+In the same way to work with Arquillian, you just nedd to :      
+* Configure POM file by adding dependencies,    
+* Implement JUnit Runner to launch application,     
+
+# Installation       
+
 
 # Available Steps   
 EasyCukes is comming with a many of steps ready to use directly in your application, below the list of steps    
@@ -13,9 +20,6 @@ With EasyCukes you can easily inject data in your database in 2 different ways :
 * Using Cucumber : calling the avalaible step "_**fill the table \"(.*?)\ with data**_"     
 * Using XML datasets : it's an DbUnit's representation of the table     
  
-# Installation     
-In the same way to work with Arquillian, you just nedd to :      
-* Configure POM file by adding dependencies,    
-* Implement JUnit Runner to launch application,  
+  
   
  
