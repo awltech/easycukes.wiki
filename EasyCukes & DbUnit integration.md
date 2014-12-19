@@ -7,6 +7,10 @@ In the same way to work with Arquillian, you just nedd to :
 * Implement JUnit Runner to launch application,     
 
 # Installation       
+## POM Configuration
+use the easyCukes dependance in pom.xml
+
+
 
 # Available Steps   
 EasyCukes is comming with a many of steps ready to use directly in your application, below the list of steps    
