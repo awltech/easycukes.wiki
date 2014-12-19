@@ -6,15 +6,16 @@ EasyCukes is comming with a list of steps
 ## Database state  
 EasyCukes provides an easy way to ensure the integrity of database state by using the available steps 
 * the operation before executing tests is (NONE|UPDATE|INSERT|...)
-* the operation after executing tests is (NONE|UPDATE|INSERT|...)  
-## Data Injection  
-With EasyCukes you can easily inject data in your database 2 different ways :   
-* Using Cucumber : calling the avalaible step "_**fill the table \"(.*?)\ with data**_"   
-* Using XML datasets : it's an DbUnit's representation of the table   
+* the operation after executing tests is (NONE|UPDATE|INSERT|...)   
+  
+## Data Injection     
+With EasyCukes you can easily inject data in your database 2 different ways :     
+* Using Cucumber : calling the avalaible step "_**fill the table \"(.*?)\ with data**_"     
+* Using XML datasets : it's an DbUnit's representation of the table     
  
-# Installation    
-In the same way to work with Arquillian, you just nedd to :    
-* Configure POM file by adding dependencies,  
-* Implement JUnit Runner to launch application,
+# Installation     
+In the same way to work with Arquillian, you just nedd to :      
+* Configure POM file by adding dependencies,    
+* Implement JUnit Runner to launch application,  
   
  
