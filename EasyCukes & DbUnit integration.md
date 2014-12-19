@@ -7,7 +7,7 @@ With EasyCukes you can easily inject data in your database 2 different ways :
 
 EasyCukes allows also to make tests to ensure that the insertion successfully  
 
-In the same way to work with Arquillian, you just nedd to:    
+In the same way to work with Arquillian, you just nedd to :    
 * Configure POM file by adding dependencies,  
 * Implement JUnit Runner to launch application,
   
