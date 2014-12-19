@@ -22,6 +22,8 @@ EasyCukes provides an easy way to ensure the integrity of database state by usin
 * the operation before executing tests is (NONE|UPDATE|INSERT|...)
 * the operation after executing tests is (NONE|UPDATE|INSERT|...)   
   
+if you do not use "NONE" easycukes will inject data at the beginning of each scenario and it will remove them at the end of each scenarion   
+
 ## Data Injection     
 With EasyCukes you can easily inject data in your database in 2 different ways :     
 * Using Cucumber : calling the avalaible step "_**fill the table \"(.*?)\ with data**_"     
