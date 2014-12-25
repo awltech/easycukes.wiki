@@ -27,11 +27,14 @@ Except for "NONE"  : easycukes will inject data at the beginning of each scenari
 ## Data Injection     
 With EasyCukes you can easily inject data in your database in 2 different ways :     
 * Using Cucumber : calling the avalaible step "_**fill the table \"(.*?)\ with data**_"     
-* Using XML datasets : it's an DbUnit's representation of the table, for example here the datatset.xml represents the table EMPLOYEE   
-<EMPLOYEE employee_uid='1'           			
-          first_name='toto'
-          last_name='toto'
-          salary="1000"/>
+* Using XML datasets : it's an DbUnit's representation of the table, for example here the datatset.xml represents the table EMPLOYEE :    
+
+         <EMPLOYEE employee_uid='1'           			
+                   first_name='toto'
+                   last_name='toto'
+                   salary="1000"/>    
+
+
   
     
  
