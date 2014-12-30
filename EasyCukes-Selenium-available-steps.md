@@ -136,7 +136,7 @@ If one of previous does not work:
 - `the loading progress is identified by the element having (id|name|class|css|link|tag|xpath) "(.*?)"`
 - `the notification is identified by the element having (id|name|class|css|link|tag|xpath) "(.*?)"`
 
-###To enable the wait for the notification message to become invisible before starting each operation
+###To enable the waiting for the notification to become invisible before starting each operation
 - `enable the waiting for notification to be hidden`
 
 ###To wait for specific element to display
