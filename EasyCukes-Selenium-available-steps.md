@@ -1,6 +1,6 @@
 #Navigation Steps
 
-##Interact with browser
+###Interact with browser
 
 - `navigate to path "(.*?)"`
 - `refresh the page`
