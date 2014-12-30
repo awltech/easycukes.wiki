@@ -6,7 +6,7 @@
 - `refresh the page`
 - `close the browser`
 
-##Switch to window/Page
+###Switch to window/Page
 
 - `switch to new window`
 - `switch to previous window`
@@ -56,7 +56,7 @@ If one of previous does not work:
 
 #Input Steps
 
-##To enter text into input field
+###To enter text into input field
 
 - `send a text "(.*?)" to element having id "(.*?)"`
 - `send a text "(.*?)" to element having name "(.*?)"`
@@ -66,7 +66,7 @@ If one of previous does not work:
 - `send a text "(.*?)" to element having tag "(.*?)"`
 - `send a text "(.*?)" to element having xpath "(.*?)"`
 
-##To select option value in Dropdown List
+###To select option value in Dropdown List
 
 - `select element having id "(.*?)" by value "(.*?)"`
 - `select element having name "(.*?)" by value "(.*?)"`
@@ -77,7 +77,7 @@ If one of previous does not work:
 - `select element having xpath "(.*?)" by value "(.*?)"`
 - `select element having id "(.*?)" by value "(.*?)"`
 
-##To select option text in Dropdown List
+###To select option text in Dropdown List
 
 - `select element having name "(.*?)" by text "(.*?)"`
 - `select element having class "(.*?)" by text "(.*?)"`
@@ -88,7 +88,7 @@ If one of previous does not work:
 
 #Assertion Steps
 
-##To assert element text
+###To assert element text
 
 - `the element having id "(.*?)" should contain "(.*?)"`
 - `the element having name "(.*?)" should contain "(.*?)"`
@@ -99,7 +99,7 @@ If one of previous does not work:
 - `the element having xpath "(.*?)" should contain "(.*?)"`
 - `the text of the page source should contain "(.*?)"`
 
-##To assert element attribute
+###To assert element attribute
 
 - `the attribute "(.*?)" of element having id "(.*?)" should contain "(.*?)"`
 - `the attribute "(.*?)" of element having name "(.*?)" should contain "(.*?)"`
@@ -109,7 +109,7 @@ If one of previous does not work:
 - `the attribute "(.*?)" of element having tag "(.*?)" should contain "(.*?)"`
 - `the attribute "(.*?)" of element having xpath "(.*?)" should contain "(.*?)"`
 
-##To assert element visibility
+###To assert element visibility
 
 - `the element having id "(.*?)" should be present`
 - `the element having name "(.*?)" should be present`
@@ -126,20 +126,20 @@ If one of previous does not work:
 - `the element having tag "(.*?)" should not be present`
 - `the element having xpath "(.*?)" should not be present`
 
-##To assert Notification messages
+###To assert Notification messages
 
 - `the notification message should be "(.*?)"`
 
 #Progress Steps
 
-##To define the elements representing the containers of the notification and the loading progress
+###To define the elements representing the containers of the notification and the loading progress
 - `the loading progress is identified by the element having (id|name|class|css|link|tag|xpath) "(.*?)"`
 - `the notification is identified by the element having (id|name|class|css|link|tag|xpath) "(.*?)"`
 
-##To enable the wait for the notification message to become invisible before starting each operation
+###To enable the wait for the notification message to become invisible before starting each operation
 - `enable the waiting for notification to be hidden`
 
-##To wait for specific element to display
+###To wait for specific element to display
 
 - `wait until element having id "(.*?)" is present`
 - `wait until element having name "(.*?)" is present`
@@ -149,7 +149,7 @@ If one of previous does not work:
 - `wait until element having tag "(.*?)" is present`
 - `wait until element having xpath "(.*?)" is present`
 
-##To wait for specific element contains a text
+###To wait for specific element contains a text
 
 - `wait until element having id "(.*?)" contains "(.*?)"`
 - `wait until element having name "(.*?)" contains "(.*?)"`
@@ -159,7 +159,7 @@ If one of previous does not work:
 - `wait until element having tag "(.*?)" contains "(.*?)"`
 - `wait until element having xpath "(.*?)" contains "(.*?)"`
 
-##To wait for loading specific attribute of an element
+###To wait for loading specific attribute of an element
 
 - `wait until loading the attribute "(.*?)" of element having id "(.*?)"`
 - `wait until loading the attribute "(.*?)" of element having name "(.*?)"`
@@ -169,7 +169,7 @@ If one of previous does not work:
 - `wait until loading the attribute "(.*?)" of element having tag "(.*?)"`
 - `wait until loading the attribute "(.*?)" of element having xpath "(.*?)"`
 
-##To wait with specific timeout
+###To wait with specific timeout
 
 - `wait (\\d+) seconds for element having id "(.*?)" contains "*"`
 - `wait (\\d+) seconds for element having name "(.*?)" contains "*"`
@@ -179,6 +179,6 @@ If one of previous does not work:
 - `wait (\\d+) seconds for element having tag "(.*?)" contains "*"`
 - `wait (\\d+) seconds for element having xpath "(.*?)" contains "*"`
 
-##To wait for specific time
+###To wait for specific time
 
 - `wait for (\\d+) seconds`
