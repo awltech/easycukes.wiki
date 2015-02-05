@@ -1,18 +1,18 @@
 Easycukes allows you to work with [Arquillian](http://arquillian.org/) easily (refer to https://github.com/awltech/easycukes/tree/master/easycukes-examples/easycukes-example-arquillian to see an example).
-   
-You only need to:    
-* configure POM file by adding dependencies, 
+
+You only need to:
+* configure POM file by adding dependencies,
 * implement JUnit Runner to launch application,
 
 # POM configuration
-You just need to add the dependencies :	
-		
+You just need to add the dependencies :
+
 ##Arquillian
 
 ```xml
 	<dependency>
 		<groupId>org.jboss.arquillian</groupId>
-		<artifactId>arquillian-bom</artifactId>				
+		<artifactId>arquillian-bom</artifactId>
 		<version>1.1.5.Final</version>
 	</dependency>
 	<dependency>
@@ -59,16 +59,16 @@ You just need to add the dependencies :
 		<artifactId>javaee-api</artifactId>
 		<version>6.0-5</version>
 		<scope>provided</scope>
-	</dependency> 
-```      
-         
+	</dependency>
+```
+
 ##Easycukes
 
 ```xml
 	<dependency>
 		<groupId>com.worldline.easycukes</groupId>
 		<artifactId>easycukes-selenium</artifactId>
-		<version>1.0.0-SNAPSHOT</version>
+		<version>1.2.0</version>
 	</dependency>
 ```
 
@@ -106,5 +106,5 @@ To test Arquillian in easycukes, you we'll just need to implement a small Runner
 	}
 ```
 
-The annotation `@RunWith` means that CukeSpace framwork (https://github.com/cukespace/cukespace) will launch the application   
+The annotation `@RunWith` means that CukeSpace framwork (https://github.com/cukespace/cukespace) will launch the application
 The annotation `@Deployement` creates and deploy the JSF application test in an embedded container server.

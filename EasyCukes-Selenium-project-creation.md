@@ -9,7 +9,7 @@ Actually, the only thing you'll need there is to add the EasyCukes dependency:
 <dependency>
 	<groupId>com.worldline.easycukes</groupId>
 	<artifactId>easycukes-selenium</artifactId>
-	<version>1.0.0-SNAPSHOT</version>
+	<version>1.2.0</version>
 </dependency>
 ```
 
